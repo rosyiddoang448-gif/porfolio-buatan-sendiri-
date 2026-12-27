@@ -1,342 +1,280 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Havindu Hemal</title>
+    <title>Muhammad Rosyid — Portfolio</title>
+    <meta name="description" content="Portfolio Muhammad Rosyid — Software Developer, Flutter Developer, Web Developer, dan UI/UX Designer.">
     <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 </head>
 <body>
-    <header class="header">
-        <a href="#" class="logo">Portfolio.</a>
+    <!-- Preloader -->
+    <div class="preloader" aria-hidden="true">
+        <div class="preloader-ring">
+            <span class="preloader-logo">MR</span>
+        </div>
+        <span class="preloader-text">Loading Portfolio</span>
+    </div>
 
-        <nav class="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#skills">Skills</a>
-            <a href="#project">Project</a>           
-            <a href="#sertivikat">Sertivikat</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <!-- Page Transition Overlay -->
+    <div class="page-transition" aria-hidden="true"></div>
+
+    <!-- Particle Background -->
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <!-- Custom Desktop Cursor -->
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <!-- Header & Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">MR</span>
+                <span>Rosyid<span class="logo-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+                <i class="bx bx-menu"></i>
+            </button>
+
+            <nav class="navbar" aria-label="Navigasi Utama">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
     </header>
 
-    <section class="home" id="home">
-        <div class="home-content">
-            <h3>Hello, It's Me</h3>
-            <h1>Muhammad Rosyid</h1>
-            <h3>And I'm a <span class="text-animation"></span></h3> 
-            <p>I'm a Web Designer with extensive experience for over 3 years.
-                expertise is to create and website design, Frontend design, and
-                many more....
-            </p>
-            <div class="social-media-home">
-                <a href="#"><i class='bx bxl-facebook'></i></a>
-                <a href="#"><i class='bx bxl-whatsapp'></i></a>
-                <a href="#"><i class='bx bxl-instagram-alt'></i></a>
-                <a href="#"><i class='bx bxl-tiktok'></i></a>
-            </div>
-            <a href="#about" class="btn home-btn">More About Me</a>
-        </div>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content reveal visible">
+                        <div class="internship-badge" role="status">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            Available for Internship
+                        </div>
+                        <p class="hero-greeting">
+                            <i class="bx bx-code-alt"></i>
+                            Hello, It's Me
+                        </p>
+                        <h1 class="hero-name">Muhammad <span class="gradient-text">Rosyid</span></h1>
+                        <h2 class="hero-role">
+                            And I'm a <span class="typing-text">Software Developer</span><span class="typing-cursor" aria-hidden="true"></span>
+                        </h2>
+                        <p class="hero-desc">
+                            Web Designer &amp; Frontend Developer yang antusias membangun antarmuka modern, responsif, dan fungsional untuk web maupun aplikasi mobile.
+                        </p>
 
-        <div class="home-img">
-            <img src="Assage/foto gunung.jpg" alt="Havindu Hemal Profile">
-        </div>
-    </section>
+                        <div class="hero-actions">
+                            <a href="projects.html" class="btn btn-primary">
+                                <i class="bx bx-briefcase-alt-2"></i>
+                                View Projects
+                            </a>
+                            <a href="about.html" class="btn btn-outline">
+                                <i class="bx bx-user"></i>
+                                About Me
+                            </a>
+                        </div>
 
-<section class="about-section" id="about">
-    <div class="about-container">
-        
-        <div class="about-image-column">
-            <div class="profile-image-container">
-                <img src="Assage/fotorosyid.jpeg" alt="Havindu Hemal Profile" class="profile-image">
-            </div>
-        </div>
+                        <div class="social-links" aria-label="Media Sosial">
+                            <a href="https://wa.me/6282142806258" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                                <i class="bx bxl-whatsapp"></i>
+                            </a>
+                            <a href="mailto:rosyiddoang448@gmail.com" aria-label="Email" title="Email">
+                                <i class="bx bxs-envelope"></i>
+                            </a>
+                            <a href="contact.html" aria-label="Instagram" title="Instagram">
+                                <i class="bx bxl-instagram-alt"></i>
+                            </a>
+                            <a href="contact.html" aria-label="TikTok" title="TikTok">
+                                <i class="bx bxl-tiktok"></i>
+                            </a>
+                            <a href="contact.html" aria-label="Facebook" title="Facebook">
+                                <i class="bx bxl-facebook"></i>
+                            </a>
+                        </div>
+                    </div>
 
-        <div class="about-content-column">
-            <h2>About Me</h2>
-            <h3>Full Stack Developer!</h3>
-            <p class="about-text">
-                I am a skilled web designer with over 3 years of experience in the industry. My passion lies in
-                creating captivating website designs and implementing them through frontend development. I 
-                take pride in staying up-to-date with current design trends and leveraging my creativity to
-                produce visually appealing and user-friendly websites. Throughout my career, I have
-                developed a deep understanding of user experience (UX) and user interface (UI) principles.
-                By putting myself in the shoes of the end-users, I strive to create intuitive and seamless
-                browsing experiences.
-            </p>
-            
-            <a href="#" class="btn-more-about">More About Me</a>
-        </div>
-
-    </div>
-</section>
-  
-
-<section class="services-section" id="services">
-    <h2 class="section-title">My <span class="neon-text">Services</span></h2>
-    
-    <div class="services-grid">
-        
-        <div class="service-card" data-service="uiux">
-            <div class="icon-container">
-                <i class="fas fa-code"></i> </div>
-            <h3>UI/UX Design</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur 
-                possimus voluptate iste temporibus impedit reiciendis 
-                praesentium, eaque molestiae officia voluptatem? Est 
-                recusandae dolorem culpa qui incidunt, velit itaque nulla!
-            </p>
-            <a href="#" class="btn-service">learn more</a>
-        </div>
-
-        <div class="service-card" data-service="web">
-            <div class="icon-container">
-                <i class="fas fa-crop-alt"></i> </div>
-            <h3>Web Design</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur 
-                possimus voluptate iste temporibus impedit reiciendis 
-                praesentium, eaque molestiae officia voluptatem? Est 
-                recusandae dolorem culpa qui incidunt, velit itaque nulla!
-            </p>
-            <a href="#" class="btn-service">learn more</a>
-        </div>
-
-        <div class="service-card" data-service="app">
-            <div class="icon-container">
-                <i class="fab fa-apple"></i> </div>
-            <h3>App Design</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur 
-                possimus voluptate iste temporibus impedit reiciendis 
-                praesentium, eaque molestiae officia voluptatem? Est 
-                recusandae dolorem culpa qui incidunt, velit itaque nulla!
-            </p>
-            <a href="#" class="btn-service">learn more</a>
-        </div>
-
-    </div>
-</section>
-
-
-<section class="skills-section" id="skills">
-    <h2 class="section-title">My <span class="neon-text">Skills</span></h2>
-
-    <div class="skills-container">
-        <div class="technical-skills">
-            <h3>Technical Skills</h3>
-            <div class="underline"></div>
-
-            <div class="skill-item" data-progress="90">
-                <div class="skill-info">
-                    <p>HTML</p>
-                    <span class="skill-percentage">90%</span>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress-fill html-fill"></div>
-                </div>
-            </div>
-
-            <div class="skill-item" data-progress="60">
-                <div class="skill-info">
-                    <p>CSS</p>
-                    <span class="skill-percentage">60%</span>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress-fill css-fill"></div>
-                </div>
-            </div>
-
-            <div class="skill-item" data-progress="85">
-                <div class="skill-info">
-                    <p>Javascript</p>
-                    <span class="skill-percentage">85%</span>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress-fill js-fill"></div>
-                </div>
-            </div>
-
-            <div class="skill-item" data-progress="50">
-                <div class="skill-info">
-                    <p>Python</p>
-                    <span class="skill-percentage">50%</span>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress-fill python-fill"></div>
-                </div>
-            </div>
-
-            <div class="skill-item" data-progress="70">
-                <div class="skill-info">
-                    <p>React</p>
-                    <span class="skill-percentage">70%</span>
-                </div>
-                <div class="progress-bar">
-                    <div class="progress-fill react-fill"></div>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="professional-skills">
-            <h3>Professional Skills</h3>
-            <div class="underline"></div>
-            
-            <div class="circle-grid">
-                <div class="circular-item" data-percent="90">
-                    <svg class="progress-ring" width="100" height="100">
-                        <circle class="ring-bg" cx="50" cy="50" r="45"></circle>
-                        <circle class="ring-fill" cx="50" cy="50" r="45"></circle>
-                    </svg>
-                    <span class="circle-percentage">90%</span>
-                    <p>Creativity</p>
-                </div>
-                
-                <div class="circular-item" data-percent="85">
-                    <svg class="progress-ring" width="100" height="100">
-                        <circle class="ring-bg" cx="50" cy="50" r="45"></circle>
-                        <circle class="ring-fill" cx="50" cy="50" r="45"></circle>
-                    </svg>
-                    <span class="circle-percentage">85%</span>
-                    <p>Communication</p>
+                    <div class="hero-visual hero-visual-fullbody reveal visible reveal-delay-1">
+                        <div class="fullbody-frame">
+                            <div class="fullbody-inner">
+                                <img src="Assage/rosyid-fullbody.jpg" alt="Foto Formal Full Body Muhammad Rosyid">
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="circular-item" data-percent="75">
-                    <svg class="progress-ring" width="100" height="100">
-                        <circle class="ring-bg" cx="50" cy="50" r="45"></circle>
-                        <circle class="ring-fill" cx="50" cy="50" r="45"></circle>
-                    </svg>
-                    <span class="circle-percentage">75%</span>
-                    <p>Problem Solving</p>
-                </div>
-                
-                <div class="circular-item" data-percent="85">
-                    <svg class="progress-ring" width="100" height="100">
-                        <circle class="ring-bg" cx="50" cy="50" r="45"></circle>
-                        <circle class="ring-fill" cx="50" cy="50" r="45"></circle>
-                    </svg>
-                    <span class="circle-percentage">85%</span>
-                    <p>Teamwork</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-<section class="project-section" id="project">
-    <h2 class="section-title">Latest <span class="neon-text">Project</span></h2>
-    
-    <div class="project-grid">
-        
-        <div class="project-card">
-            <img src="Assage/foto1.png" alt="UI/UX Project" class="project-img">
-            <div class="project-overlay">
-                <h4>UI/UX Design</h4>
-                <p>Menciptakan antarmuka yang intuitif dan pengalaman pengguna yang mulus.</p>
-                <a href="#" class="view-details"><i class="fas fa-eye"></i></a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <img src="Assage/foto2.png" alt="Website Development" class="project-img">
-            <div class="project-overlay">
-                <h4>Website Development</h4>
-                <p>Pengembangan situs web cepat dan responsif dengan teknologi terbaru.</p>
-                <a href="#" class="view-details"><i class="fas fa-eye"></i></a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <img src="Assage/foto3.png" alt="Mobile App Design" class="project-img">
-            <div class="project-overlay">
-                <h4>Mobile App Design</h4>
-                <p>Desain aplikasi seluler yang menarik dan mudah digunakan di berbagai platform.</p>
-                <a href="#" class="view-details"><i class="fas fa-eye"></i></a>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-
-<section class="project-section" id="sertivikat">
-        <h2 class="section-title">Latest<span class="highlight">Sertivikat</span></h2>
-
-        <div class="project-container">
-
-            <div class="project-item">
-                <img src="Assage/sartivikat1.png" alt="UI/UX Mobile App" class="project-image">
-                <div class="project-overlay">
-                    <h3>Belajar Dasar AI</h3>
+                <div class="home-highlights">
+                    <a href="services.html" class="glass-card highlight-card reveal">
+                        <div class="highlight-icon"><i class="bx bx-globe"></i></div>
+                        <div>
+                            <h3>Web Development</h3>
+                            <p>Responsif &amp; modern UI</p>
+                        </div>
+                    </a>
+                    <a href="skills.html" class="glass-card highlight-card reveal reveal-delay-1">
+                        <div class="highlight-icon"><i class="bx bx-mobile-alt"></i></div>
+                        <div>
+                            <h3>Flutter &amp; Mobile</h3>
+                            <p>Pengembangan lintas platform</p>
+                        </div>
+                    </a>
+                    <a href="certificates.html" class="glass-card highlight-card reveal reveal-delay-2">
+                        <div class="highlight-icon"><i class="bx bx-award"></i></div>
+                        <div>
+                            <h3>13 Sertifikat</h3>
+                            <p>Dicoding &amp; CODEPOLITAN</p>
+                        </div>
+                    </a>
                 </div>
             </div>
+        </section>
 
-            <div class="project-item">
-                <img src="Assage/sartivikat2.png" alt="Website Development" class="project-image">
-                <div class="project-overlay">
-                    <h3>Belajar Dasar Pemrograman WEB</h3>
+        <!-- Portfolio Statistics -->
+        <section class="dashboard-section">
+            <div class="container">
+                <div class="dashboard-heading reveal">
+                    <h2>Portfolio <span class="gradient-text">Statistics</span></h2>
+                    <p>Ringkasan data asli dari portofolio saya.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="glass-card stat-card reveal">
+                        <div class="stat-icon"><i class="bx bx-folder-open"></i></div>
+                        <div>
+                            <div class="stat-number" data-target="3">0</div>
+                            <div class="stat-label">Total Projects</div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card stat-card reveal reveal-delay-1">
+                        <div class="stat-icon"><i class="bx bx-award"></i></div>
+                        <div>
+                            <div class="stat-number" data-target="13">0</div>
+                            <div class="stat-label">Total Certificates</div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card stat-card reveal reveal-delay-2">
+                        <div class="stat-icon"><i class="bx bx-chip"></i></div>
+                        <div>
+                            <div class="stat-number" data-target="8">0</div>
+                            <div class="stat-label">Technologies Learned</div>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <div class="project-item">
-                <img src="Assage/sartivikat3.png" alt="E-learning App Mockup" class="project-image">
-                <div class="project-overlay">
-                    <h3>Pengenalan ke logika (pemrograman)</h3>
+        <!-- Interactive Developer Terminal & Featured Project -->
+        <section class="dashboard-section">
+            <div class="container">
+                <div class="dashboard-dual-grid">
+                    <!-- Interactive Developer Terminal -->
+                    <div class="reveal">
+                        <div class="dashboard-heading">
+                            <h2>Developer <span class="gradient-text">Terminal</span></h2>
+                        </div>
+                        <div class="dev-terminal" aria-label="Interactive Developer Terminal">
+                            <div class="terminal-header">
+                                <div class="terminal-dots" aria-hidden="true">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <span class="terminal-title">rosyid@portfolio:~</span>
+                            </div>
+                            <div class="terminal-body" id="devTerminalBody">
+                                <div class="terminal-line">
+                                    <span class="terminal-prompt">&gt;</span>
+                                    <span class="terminal-cursor" aria-hidden="true"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Featured Project -->
+                    <div class="reveal reveal-delay-1">
+                        <div class="dashboard-heading">
+                            <h2>Featured <span class="gradient-text">Project</span></h2>
+                        </div>
+                        <article class="glass-card featured-project-card">
+                            <div class="featured-thumb">
+                                <img src="Assage/foto2.png" alt="Featured Project Website Development">
+                                <span class="featured-badge"><i class="bx bxs-star"></i> Unggulan</span>
+                            </div>
+                            <div class="featured-body">
+                                <h3>Website Development</h3>
+                                <p>Pengembangan situs web cepat dan responsif dengan teknologi modern untuk tampil profesional di berbagai perangkat.</p>
+                                <div class="tech-tags">
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+                                    <span>JavaScript</span>
+                                </div>
+                                <div class="project-actions">
+                                    <a href="projects.html?project=web" class="btn btn-primary btn-sm">
+                                        <i class="bx bx-show"></i> View Project
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
                 </div>
             </div>
+        </section>
 
-        </div>
-    </section>
+        <!-- Animated Tech Stack -->
+        <section class="dashboard-section" style="padding-bottom: 84px;">
+            <div class="container">
+                <div class="dashboard-heading reveal">
+                    <h2>Tech <span class="gradient-text">Stack</span></h2>
+                    <p>Teknologi yang saya gunakan dan pelajari.</p>
+                </div>
 
-
-<section class="contact" id="contact">
-        <div class="contact-info">
-            <h2 class="heading">Contact <span>Me</span></h2>
-            <h1 class="name">Muhammad Rosyid</h1>
-            <h3>And I'm a Web Design Frontend Developer UI/UX Designer</h3>
-            
-            <p class="contact-description">I'm a Web Designer with extensive experience for over 3 years,
-                quidem fugit? create and website design, Frontend design, and
-                many more....
-            </p>
-
-            <div class="contact-details">
-                <p><i class='bx bxs-envelope'></i> rosyiddoang448@gmail.com</p>
-                <p><i class='bx bxs-phone'></i> 0821-4280-6258</p>
+                <div class="tech-orbit-grid">
+                    <div class="tech-float-item reveal" data-tooltip="Flutter">
+                        <i class="bx bxl-flutter"></i>
+                        <span>Flutter</span>
+                    </div>
+                    <div class="tech-float-item reveal reveal-delay-1" data-tooltip="Dart">
+                        <i class="bx bx-code-alt"></i>
+                        <span>Dart</span>
+                    </div>
+                    <div class="tech-float-item reveal reveal-delay-2" data-tooltip="Firebase">
+                        <i class="bx bxl-firebase"></i>
+                        <span>Firebase</span>
+                    </div>
+                    <div class="tech-float-item reveal" data-tooltip="HTML">
+                        <i class="bx bxl-html5"></i>
+                        <span>HTML</span>
+                    </div>
+                    <div class="tech-float-item reveal reveal-delay-1" data-tooltip="CSS">
+                        <i class="bx bxl-css3"></i>
+                        <span>CSS</span>
+                    </div>
+                    <div class="tech-float-item reveal reveal-delay-2" data-tooltip="JavaScript">
+                        <i class="bx bxl-javascript"></i>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
             </div>
-            
-            <div class="social-media-contact">
-                <a href="#"><i class='bx bxl-pinterest-alt'></i></a>
-                <a href="#"><i class='bx bxl-twitter'></i></a>
-                <a href="#"><i class='bx bxs-envelope'></i></a>
-                <a href="#"><i class='bx bxl-linkedin'></i></a>
-            </div>
-            
-        </div>
-
-        <form action="#" class="contact-form">
-            <div class="input-box">
-                <input type="text" placeholder="Enter Your Name">
-                <input type="email" placeholder="Enter Your Email">
-                <input type="text" placeholder="Enter Your Subject">
-            </div>
-            <textarea name="message" placeholder="Enter Your Message"></textarea>
-            
-            <input type="submit" value="Submit" class="btn contact-submit-btn">
-        </form>
-    </section>
+        </section>
+    </main>
 
     <footer class="footer">
-        <div class="footer-text">
-            <p>Copyright dolor amet consieltetu, consietion on thesdigned to escort lode.</p>
-        </div>
-        <div class="footer-iconTop">
-            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        <div class="container footer-inner">
+            <p>&copy; 2026 Muhammad Rosyid. All rights reserved.</p>
+            <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas">
+                <i class="bx bx-up-arrow-alt"></i>
+            </a>
         </div>
     </footer>
 
-<script src="style.js"></script>   
+    <script src="style.js"></script>
 </body>
 </html>

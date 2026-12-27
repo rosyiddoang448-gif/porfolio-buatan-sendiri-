@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills — Muhammad Rosyid</title>
+    <meta name="description" content="Keahlian teknis dan profesional Muhammad Rosyid: HTML, CSS, JavaScript, Python, React, Flutter, Dart, dan Firebase.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="preloader" aria-hidden="true">
+        <div class="preloader-ring">
+            <span class="preloader-logo">MR</span>
+        </div>
+        <span class="preloader-text">Loading Portfolio</span>
+    </div>
+
+    <div class="page-transition" aria-hidden="true"></div>
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">MR</span>
+                <span>Rosyid<span class="logo-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+                <i class="bx bx-menu"></i>
+            </button>
+
+            <nav class="navbar" aria-label="Navigasi Utama">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="skills.html" class="active">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <div class="container">
+                <div class="section-header reveal visible">
+                    <span class="section-eyebrow"><i class="bx bx-chip"></i> Skills</span>
+                    <h1 class="section-title">Kemampuan &amp; <span class="gradient-text">Teknologi</span></h1>
+                    <p class="section-subtitle">Teknologi web, pemrograman, dan perangkat mobile yang saya gunakan dan pelajari.</p>
+                </div>
+
+                <!-- Hidden SVG Gradient Definition for Circular Rings -->
+                <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#00f0ff"></stop>
+                            <stop offset="100%" stop-color="#8b5cf6"></stop>
+                        </linearGradient>
+                    </defs>
+                </svg>
+
+                <div class="skills-layout">
+                    <!-- Technical Skills (Existing Percentages) -->
+                    <div class="glass-card panel-card reveal visible">
+                        <h2 class="panel-title"><i class="bx bx-code-curly"></i> Technical Skills</h2>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-head">
+                                    <span class="skill-name"><i class="bx bxl-html5"></i> HTML</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-progress="90"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item">
+                                <div class="skill-head">
+                                    <span class="skill-name"><i class="bx bxl-css3"></i> CSS</span>
+                                    <span class="skill-percent">60%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-progress="60"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item">
+                                <div class="skill-head">
+                                    <span class="skill-name"><i class="bx bxl-javascript"></i> JavaScript</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-progress="85"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item">
+                                <div class="skill-head">
+                                    <span class="skill-name"><i class="bx bxl-python"></i> Python</span>
+                                    <span class="skill-percent">50%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-progress="50"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item">
+                                <div class="skill-head">
+                                    <span class="skill-name"><i class="bx bxl-react"></i> React</span>
+                                    <span class="skill-percent">70%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-progress="70"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professional Skills (Existing Percentages) -->
+                    <div class="glass-card panel-card reveal visible reveal-delay-1">
+                        <h2 class="panel-title"><i class="bx bx-brain"></i> Professional Skills</h2>
+                        <div class="circle-grid">
+                            <div class="circle-skill" data-percent="90">
+                                <div class="ring-wrap">
+                                    <svg viewBox="0 0 110 110">
+                                        <circle class="ring-bg" cx="55" cy="55" r="45"></circle>
+                                        <circle class="ring-progress" cx="55" cy="55" r="45"></circle>
+                                    </svg>
+                                    <span class="ring-label">90%</span>
+                                </div>
+                                <p>Creativity</p>
+                            </div>
+
+                            <div class="circle-skill" data-percent="85">
+                                <div class="ring-wrap">
+                                    <svg viewBox="0 0 110 110">
+                                        <circle class="ring-bg" cx="55" cy="55" r="45"></circle>
+                                        <circle class="ring-progress" cx="55" cy="55" r="45"></circle>
+                                    </svg>
+                                    <span class="ring-label">85%</span>
+                                </div>
+                                <p>Communication</p>
+                            </div>
+
+                            <div class="circle-skill" data-percent="75">
+                                <div class="ring-wrap">
+                                    <svg viewBox="0 0 110 110">
+                                        <circle class="ring-bg" cx="55" cy="55" r="45"></circle>
+                                        <circle class="ring-progress" cx="55" cy="55" r="45"></circle>
+                                    </svg>
+                                    <span class="ring-label">75%</span>
+                                </div>
+                                <p>Problem Solving</p>
+                            </div>
+
+                            <div class="circle-skill" data-percent="85">
+                                <div class="ring-wrap">
+                                    <svg viewBox="0 0 110 110">
+                                        <circle class="ring-bg" cx="55" cy="55" r="45"></circle>
+                                        <circle class="ring-progress" cx="55" cy="55" r="45"></circle>
+                                    </svg>
+                                    <span class="ring-label">85%</span>
+                                </div>
+                                <p>Teamwork</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile & Cloud Stack (No invented percentages) -->
+                <div class="reveal">
+                    <h2 class="panel-title" style="justify-content: center; margin-bottom: 24px;">
+                        <i class="bx bx-layer"></i> Mobile &amp; Cloud Technologies
+                    </h2>
+                    <div class="tech-badges-grid">
+                        <div class="glass-card tech-badge-card">
+                            <i class="bx bxl-flutter"></i>
+                            <div>
+                                <h4>Flutter</h4>
+                                <span>Cross-platform UI framework</span>
+                            </div>
+                        </div>
+                        <div class="glass-card tech-badge-card">
+                            <i class="bx bx-code-alt"></i>
+                            <div>
+                                <h4>Dart</h4>
+                                <span>Bahasa pemrograman Flutter</span>
+                            </div>
+                        </div>
+                        <div class="glass-card tech-badge-card">
+                            <i class="bx bxl-firebase"></i>
+                            <div>
+                                <h4>Firebase</h4>
+                                <span>Backend, auth &amp; database cloud</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Muhammad Rosyid. All rights reserved.</p>
+            <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas">
+                <i class="bx bx-up-arrow-alt"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="style.js"></script>
+</body>
+</html>

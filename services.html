@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services — Muhammad Rosyid</title>
+    <meta name="description" content="Layanan Web Development, Mobile App Development, dan UI/UX Design oleh Muhammad Rosyid.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="preloader" aria-hidden="true">
+        <div class="preloader-ring">
+            <span class="preloader-logo">MR</span>
+        </div>
+        <span class="preloader-text">Loading Portfolio</span>
+    </div>
+
+    <div class="page-transition" aria-hidden="true"></div>
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">MR</span>
+                <span>Rosyid<span class="logo-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+                <i class="bx bx-menu"></i>
+            </button>
+
+            <nav class="navbar" aria-label="Navigasi Utama">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html" class="active">Services</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-section" style="padding-bottom: 64px;">
+            <div class="container">
+                <div class="section-header reveal visible">
+                    <span class="section-eyebrow"><i class="bx bx-layer"></i> Services</span>
+                    <h1 class="section-title">Layanan yang Saya <span class="gradient-text">Tawarkan</span></h1>
+                    <p class="section-subtitle">Solusi digital yang modern, responsif, dan dirancang sesuai kebutuhan pengguna.</p>
+                </div>
+
+                <!-- 1. Service Cards -->
+                <div class="services-grid">
+                    <article
+                        class="glass-card service-card reveal visible"
+                        data-title="Web Development"
+                        data-desc="Pembuatan website responsif, ringan, dan modern menggunakan HTML, CSS, dan JavaScript yang nyaman diakses di semua perangkat."
+                        data-details="Responsive website|Modern frontend development|HTML, CSS, dan JavaScript|Website yang ringan dan mudah digunakan"
+                    >
+                        <div class="service-icon"><i class="bx bx-code-alt"></i></div>
+                        <h3>Web Development</h3>
+                        <p>Pembuatan website responsif, ringan, dan terstruktur dengan HTML, CSS, serta JavaScript modern.</p>
+                        <ul class="service-features">
+                            <li><i class="bx bx-check"></i> Responsive website</li>
+                            <li><i class="bx bx-check"></i> Modern frontend development</li>
+                            <li><i class="bx bx-check"></i> Ringan &amp; mudah digunakan</li>
+                        </ul>
+                        <div class="service-card-action">
+                            <button class="btn btn-outline btn-sm" data-open-service style="width: 100%;">
+                                <i class="bx bx-info-circle"></i> Explore Details
+                            </button>
+                        </div>
+                    </article>
+
+                    <article
+                        class="glass-card service-card reveal visible reveal-delay-1"
+                        data-title="Mobile App Development"
+                        data-desc="Pengembangan konsep dan antarmuka aplikasi mobile lintas platform menggunakan Flutter, Dart, dan integrasi Firebase."
+                        data-details="Flutter dan Dart|Cross-platform application|Firebase integration|Modern mobile application interface"
+                    >
+                        <div class="service-icon"><i class="bx bx-mobile-alt"></i></div>
+                        <h3>Mobile App Development</h3>
+                        <p>Pengembangan aplikasi mobile lintas platform menggunakan Flutter, Dart, dan dukungan Firebase.</p>
+                        <ul class="service-features">
+                            <li><i class="bx bx-check"></i> Flutter &amp; Dart</li>
+                            <li><i class="bx bx-check"></i> Cross-platform application</li>
+                            <li><i class="bx bx-check"></i> Firebase integration</li>
+                        </ul>
+                        <div class="service-card-action">
+                            <button class="btn btn-outline btn-sm" data-open-service style="width: 100%;">
+                                <i class="bx bx-info-circle"></i> Explore Details
+                            </button>
+                        </div>
+                    </article>
+
+                    <article
+                        class="glass-card service-card reveal visible reveal-delay-2"
+                        data-title="UI/UX Design"
+                        data-desc="Perancangan tampilan antarmuka yang estetis, konsisten, dan fokus pada pengalaman pengguna mulai dari wireframe hingga prototype."
+                        data-details="User interface design|User experience|Wireframe|Prototype|Modern and user-friendly design"
+                    >
+                        <div class="service-icon"><i class="bx bx-palette"></i></div>
+                        <h3>UI/UX Design</h3>
+                        <p>Perancangan tampilan antarmuka yang modern, bersih, dan ramah pengguna dari wireframe hingga prototype.</p>
+                        <ul class="service-features">
+                            <li><i class="bx bx-check"></i> User interface &amp; experience</li>
+                            <li><i class="bx bx-check"></i> Wireframe &amp; prototype</li>
+                            <li><i class="bx bx-check"></i> Modern &amp; user-friendly</li>
+                        </ul>
+                        <div class="service-card-action">
+                            <button class="btn btn-outline btn-sm" data-open-service style="width: 100%;">
+                                <i class="bx bx-info-circle"></i> Explore Details
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 3. My Work Process -->
+                <div class="services-section-block">
+                    <div class="services-block-header reveal">
+                        <h2>My Work <span class="gradient-text">Process</span></h2>
+                        <p>Alur kerja sederhana yang saya terapkan dalam setiap project.</p>
+                    </div>
+                    <div class="process-timeline">
+                        <div class="glass-card process-step reveal">
+                            <div class="process-number">01</div>
+                            <h3>Planning</h3>
+                            <p>Memahami kebutuhan dan menentukan konsep project.</p>
+                        </div>
+                        <div class="glass-card process-step reveal reveal-delay-1">
+                            <div class="process-number">02</div>
+                            <h3>Design</h3>
+                            <p>Membuat rancangan tampilan dan pengalaman pengguna.</p>
+                        </div>
+                        <div class="glass-card process-step reveal reveal-delay-2">
+                            <div class="process-number">03</div>
+                            <h3>Development</h3>
+                            <p>Mulai mengembangkan website atau aplikasi.</p>
+                        </div>
+                        <div class="glass-card process-step reveal reveal-delay-3">
+                            <div class="process-number">04</div>
+                            <h3>Testing</h3>
+                            <p>Memeriksa fungsi, tampilan, dan memperbaiki error.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Technologies & Tools -->
+                <div class="services-section-block">
+                    <div class="services-block-header reveal">
+                        <h2>Technologies &amp; <span class="gradient-text">Tools</span></h2>
+                        <p>Bahasa, framework, dan perangkat yang saya pelajari.</p>
+                    </div>
+                    <div class="tech-grid-8">
+                        <div class="tech-float-item reveal" data-tooltip="HTML5">
+                            <i class="bx bxl-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="tech-float-item reveal reveal-delay-1" data-tooltip="CSS3">
+                            <i class="bx bxl-css3"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="tech-float-item reveal reveal-delay-2" data-tooltip="JavaScript">
+                            <i class="bx bxl-javascript"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="tech-float-item reveal reveal-delay-3" data-tooltip="Flutter">
+                            <i class="bx bxl-flutter"></i>
+                            <span>Flutter</span>
+                        </div>
+                        <div class="tech-float-item reveal" data-tooltip="Dart">
+                            <i class="bx bx-code-alt"></i>
+                            <span>Dart</span>
+                        </div>
+                        <div class="tech-float-item reveal reveal-delay-1" data-tooltip="Firebase">
+                            <i class="bx bxl-firebase"></i>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="tech-float-item reveal reveal-delay-2" data-tooltip="Visual Studio Code">
+                            <i class="bx bxl-visual-studio"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="tech-float-item reveal reveal-delay-3" data-tooltip="GitHub">
+                            <i class="bx bxl-github"></i>
+                            <span>GitHub</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Why Work With Me -->
+                <div class="services-section-block">
+                    <div class="services-block-header reveal">
+                        <h2>Why Work <span class="gradient-text">With Me</span></h2>
+                        <p>Nilai yang saya pegang sebagai pelajar RPL yang terus berkembang.</p>
+                    </div>
+                    <div class="highlights-grid-4">
+                        <article class="glass-card highlight-feature-card reveal">
+                            <div class="highlight-feature-icon"><i class="bx bx-bulb"></i></div>
+                            <h3>Creative Thinking</h3>
+                            <p>Berusaha menghadirkan ide tampilan yang segar, modern, dan sesuai karakter project.</p>
+                        </article>
+                        <article class="glass-card highlight-feature-card reveal reveal-delay-1">
+                            <div class="highlight-feature-icon"><i class="bx bx-book-open"></i></div>
+                            <h3>Continuous Learning</h3>
+                            <p>Terus mempelajari teknologi baru dan memperbaiki keterampilan melalui latihan nyata.</p>
+                        </article>
+                        <article class="glass-card highlight-feature-card reveal reveal-delay-2">
+                            <div class="highlight-feature-icon"><i class="bx bx-devices"></i></div>
+                            <h3>Responsive Design</h3>
+                            <p>Memastikan tampilan tetap rapi dan nyaman dibuka di smartphone, tablet, maupun laptop.</p>
+                        </article>
+                        <article class="glass-card highlight-feature-card reveal reveal-delay-3">
+                            <div class="highlight-feature-icon"><i class="bx bx-check-double"></i></div>
+                            <h3>Clean Code</h3>
+                            <p>Menulis struktur HTML, CSS, dan JavaScript yang rapi agar mudah dipahami dan dikembangkan.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- 6. FAQ Section -->
+                <div class="services-section-block">
+                    <div class="services-block-header reveal">
+                        <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+                        <p>Beberapa pertanyaan umum seputar layanan dan teknologi yang saya gunakan.</p>
+                    </div>
+                    <div class="faq-list reveal">
+                        <div class="glass-card faq-item">
+                            <button class="faq-question" type="button">
+                                <span>What services do you offer?</span>
+                                <i class="bx bx-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Saya fokus pada Web Development (frontend &amp; website responsif), Mobile App Development (Flutter &amp; Dart), dan UI/UX Design.</p>
+                            </div>
+                        </div>
+
+                        <div class="glass-card faq-item">
+                            <button class="faq-question" type="button">
+                                <span>What technologies do you use?</span>
+                                <i class="bx bx-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Teknologi yang saya gunakan dan pelajari meliputi HTML5, CSS3, JavaScript, Flutter, Dart, Firebase, Visual Studio Code, dan GitHub.</p>
+                            </div>
+                        </div>
+
+                        <div class="glass-card faq-item">
+                            <button class="faq-question" type="button">
+                                <span>Can you build responsive websites?</span>
+                                <i class="bx bx-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Ya, setiap website yang saya buat dirancang responsif agar tampil rapi di smartphone, tablet, maupun desktop.</p>
+                            </div>
+                        </div>
+
+                        <div class="glass-card faq-item">
+                            <button class="faq-question" type="button">
+                                <span>Can you develop mobile applications?</span>
+                                <i class="bx bx-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Saat ini saya sedang mendalami pengembangan aplikasi mobile lintas platform menggunakan Flutter, Dart, dan integrasi Firebase.</p>
+                            </div>
+                        </div>
+
+                        <div class="glass-card faq-item">
+                            <button class="faq-question" type="button">
+                                <span>How can I contact you?</span>
+                                <i class="bx bx-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Anda dapat menghubungi saya melalui halaman Contact, email ke rosyiddoang448@gmail.com, atau WhatsApp di 0821-4280-6258.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. Let's Work Together -->
+                <div class="services-section-block reveal">
+                    <div class="glass-card connect-cta-card">
+                        <h2>Have a Project in <span class="gradient-text">Mind?</span></h2>
+                        <p>Let's discuss ideas and build something meaningful together.</p>
+                        <div class="connect-cta-actions">
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="bx bx-send"></i> Contact Me
+                            </a>
+                            <a href="projects.html" class="btn btn-outline">
+                                <i class="bx bx-briefcase-alt-2"></i> View My Projects
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Service Detail Modal -->
+    <div class="modal" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Tutup detail layanan">&times;</button>
+            <h2 class="modal-title" id="serviceModalTitle"></h2>
+            <p class="modal-desc"></p>
+            <ul class="service-modal-list"></ul>
+            <div style="margin-top: 24px;">
+                <a href="contact.html" class="btn btn-primary btn-sm">
+                    <i class="bx bx-send"></i> Diskusikan Layanan Ini
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Muhammad Rosyid. All rights reserved.</p>
+            <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas">
+                <i class="bx bx-up-arrow-alt"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="style.js"></script>
+</body>
+</html>
