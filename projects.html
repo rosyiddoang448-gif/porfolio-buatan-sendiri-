@@ -45,22 +45,68 @@
     </header>
 
     <main>
-        <section class="page-section">
+        <section class="page-section" style="padding-bottom: 64px;">
             <div class="container">
+                <!-- Hero Heading -->
                 <div class="section-header reveal visible">
                     <span class="section-eyebrow"><i class="bx bx-briefcase-alt-2"></i> Projects</span>
-                    <h1 class="section-title">Portfolio <span class="gradient-text">Project</span></h1>
-                    <p class="section-subtitle">Beberapa karya desain antarmuka, website, dan aplikasi mobile yang telah saya kerjakan.</p>
+                    <h1 class="section-title">Portfolio <span class="gradient-text">Projects</span></h1>
+                    <p class="section-subtitle">Koleksi karya desain antarmuka, pengembangan website, dan aplikasi mobile yang telah saya kerjakan.</p>
+                    <div class="project-count-pill">
+                        <i class="bx bx-layer"></i> 3 Projects Tersedia
+                    </div>
                 </div>
+
+                <!-- Featured Project -->
+                <article
+                    class="glass-card featured-showcase reveal visible"
+                    data-title="Website Development"
+                    data-desc="Pengembangan situs web cepat dan responsif dengan teknologi modern untuk menampilkan informasi secara profesional di desktop, tablet, dan smartphone."
+                    data-img="Assage/foto2.png"
+                    data-tech="HTML, CSS, JavaScript"
+                    data-features="Desain responsif di semua perangkat|Animasi halus dan ringan|Struktur kode rapi & mudah dikembangkan"
+                >
+                    <div class="featured-showcase-media">
+                        <img src="Assage/foto2.png" alt="Featured Project Website Development">
+                        <span class="featured-badge"><i class="bx bxs-star"></i> Featured Project</span>
+                    </div>
+                    <div class="featured-showcase-body">
+                        <span class="project-category" style="position: static; display: inline-block;">Web Development</span>
+                        <h2>Website Development</h2>
+                        <p>Pengembangan situs web cepat dan responsif dengan teknologi modern untuk tampil profesional di desktop, tablet, dan smartphone.</p>
+                        <ul class="featured-features">
+                            <li><i class="bx bx-check-circle"></i> Desain responsif di semua perangkat</li>
+                            <li><i class="bx bx-check-circle"></i> Animasi halus dan performa ringan</li>
+                            <li><i class="bx bx-check-circle"></i> Siap dipublikasikan di GitHub Pages</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn btn-primary btn-sm" data-open-project>
+                                <i class="bx bx-show"></i> View Details
+                            </button>
+                            <a href="https://github.com/rosyiddoang448-gif/porfolio-buatan-sendiri-" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                <i class="bx bxl-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
 
                 <!-- Filter Kategori -->
                 <div class="filter-bar reveal visible" role="group" aria-label="Filter kategori project">
-                    <button class="filter-btn active" data-filter="all">Semua</button>
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
                     <button class="filter-btn" data-filter="uiux">UI/UX</button>
-                    <button class="filter-btn" data-filter="web">Web</button>
-                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="laravel">Laravel</button>
+                    <button class="filter-btn" data-filter="flutter">Flutter</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
                 </div>
 
+                <!-- Projects Grid -->
                 <div class="projects-grid">
                     <!-- Project 1 -->
                     <article
@@ -69,10 +115,11 @@
                         data-title="UI/UX Design"
                         data-desc="Menciptakan antarmuka yang intuitif dan pengalaman pengguna yang mulus melalui tata letak modern, tipografi yang jelas, dan alur navigasi yang terstruktur."
                         data-img="Assage/foto1.png"
-                        data-tech="UI/UX, Figma, Responsive Design"
+                        data-tech="UI/UX, Design System, Prototype"
+                        data-features="Tata letak bersih & modern|Tipografi dan kontras nyaman dibaca|Fokus pada kemudahan pengguna"
                     >
                         <div class="project-thumb">
-                            <img src="Assage/foto1.png" alt="Preview UI/UX Design">
+                            <img loading="lazy" src="Assage/foto1.png" alt="Preview UI/UX Design">
                             <span class="project-category">UI/UX</span>
                         </div>
                         <div class="project-body">
@@ -87,7 +134,7 @@
                                 <button class="btn btn-primary btn-sm" data-open-project>
                                     <i class="bx bx-show"></i> Detail
                                 </button>
-                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                <a href="https://github.com/rosyiddoang448-gif" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
                                     <i class="bx bxl-github"></i> GitHub
                                 </a>
                             </div>
@@ -102,9 +149,10 @@
                         data-desc="Pengembangan situs web cepat dan responsif dengan teknologi modern untuk menampilkan informasi secara profesional di desktop, tablet, dan smartphone."
                         data-img="Assage/foto2.png"
                         data-tech="HTML, CSS, JavaScript"
+                        data-features="Responsif di desktop, tablet, dan HP|Navigasi multi-halaman halus|Kode HTML, CSS, JS yang rapi"
                     >
                         <div class="project-thumb">
-                            <img src="Assage/foto2.png" alt="Preview Website Development">
+                            <img loading="lazy" src="Assage/foto2.png" alt="Preview Website Development">
                             <span class="project-category">Web</span>
                         </div>
                         <div class="project-body">
@@ -119,7 +167,7 @@
                                 <button class="btn btn-primary btn-sm" data-open-project>
                                     <i class="bx bx-show"></i> Detail
                                 </button>
-                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                <a href="https://github.com/rosyiddoang448-gif/porfolio-buatan-sendiri-" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
                                     <i class="bx bxl-github"></i> GitHub
                                 </a>
                             </div>
@@ -129,14 +177,15 @@
                     <!-- Project 3 -->
                     <article
                         class="glass-card project-card reveal visible reveal-delay-2"
-                        data-category="mobile"
+                        data-category="mobile,flutter"
                         data-title="Mobile App Design"
                         data-desc="Desain aplikasi seluler yang menarik dan mudah digunakan di berbagai platform dengan pendekatan modern serta komponen yang konsisten."
                         data-img="Assage/foto3.png"
                         data-tech="Flutter, Dart, Mobile UI"
+                        data-features="Desain modern untuk Android & iOS|Komponen antarmuka yang konsisten|Fokus pada kenyamanan navigasi mobile"
                     >
                         <div class="project-thumb">
-                            <img src="Assage/foto3.png" alt="Preview Mobile App Design">
+                            <img loading="lazy" src="Assage/foto3.png" alt="Preview Mobile App Design">
                             <span class="project-category">Mobile</span>
                         </div>
                         <div class="project-body">
@@ -151,12 +200,19 @@
                                 <button class="btn btn-primary btn-sm" data-open-project>
                                     <i class="bx bx-show"></i> Detail
                                 </button>
-                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                <a href="https://github.com/rosyiddoang448-gif" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
                                     <i class="bx bxl-github"></i> GitHub
                                 </a>
                             </div>
                         </div>
                     </article>
+                </div>
+
+                <!-- Empty State -->
+                <div class="glass-card projects-empty-state" id="projectsEmptyState">
+                    <i class="bx bx-folder-open"></i>
+                    <h3>Belum Ada Project di Kategori Ini</h3>
+                    <p>Project untuk kategori tersebut sedang dalam tahap pengembangan. Silakan pilih kategori lain.</p>
                 </div>
             </div>
         </section>
@@ -169,6 +225,7 @@
             <img src="" alt="" class="modal-img">
             <h2 class="modal-title" id="projectModalTitle"></h2>
             <p class="modal-desc"></p>
+            <ul class="project-modal-features"></ul>
             <div class="tech-tags" style="margin-bottom: 0;"></div>
         </div>
     </div>
@@ -176,9 +233,20 @@
     <footer class="footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Muhammad Rosyid. All rights reserved.</p>
-            <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas">
-                <i class="bx bx-up-arrow-alt"></i>
-            </a>
+            <div class="footer-links">
+                <a href="https://github.com/rosyiddoang448-gif" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                    <i class="bx bxl-github"></i>
+                </a>
+                <a href="mailto:rosyiddoang448@gmail.com" aria-label="Email" title="Email">
+                    <i class="bx bxs-envelope"></i>
+                </a>
+                <a href="https://wa.me/6282142806258" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                    <i class="bx bxl-whatsapp"></i>
+                </a>
+                <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas">
+                    <i class="bx bx-up-arrow-alt"></i>
+                </a>
+            </div>
         </div>
     </footer>
 

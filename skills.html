@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skills — Muhammad Rosyid</title>
-    <meta name="description" content="Keahlian teknis dan profesional Muhammad Rosyid: HTML, CSS, JavaScript, Python, React, Flutter, Dart, dan Firebase.">
+    <meta name="description" content="Keahlian teknis, profesional, teknologi mobile, dan tools pengembangan yang dikuasai dan dipelajari Muhammad Rosyid.">
     <link rel="stylesheet" href="style.css">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 </head>
@@ -45,12 +45,17 @@
     </header>
 
     <main>
-        <section class="page-section">
+        <section class="page-section" style="padding-bottom: 64px;">
             <div class="container">
                 <div class="section-header reveal visible">
                     <span class="section-eyebrow"><i class="bx bx-chip"></i> Skills</span>
                     <h1 class="section-title">Kemampuan &amp; <span class="gradient-text">Teknologi</span></h1>
-                    <p class="section-subtitle">Teknologi web, pemrograman, dan perangkat mobile yang saya gunakan dan pelajari.</p>
+                    <p class="section-subtitle">Ringkasan kemampuan teknis, soft skills, teknologi mobile, dan tools pengembangan saya.</p>
+                    <div class="skills-summary-pills">
+                        <span class="skills-summary-pill"><i class="bx bx-code-alt"></i> 5 Technical Skills</span>
+                        <span class="skills-summary-pill"><i class="bx bx-brain"></i> 4 Professional Skills</span>
+                        <span class="skills-summary-pill"><i class="bx bx-layer"></i> 6 Mobile &amp; Tools</span>
+                    </div>
                 </div>
 
                 <!-- Hidden SVG Gradient Definition for Circular Rings -->
@@ -64,7 +69,7 @@
                 </svg>
 
                 <div class="skills-layout">
-                    <!-- Technical Skills (Existing Percentages) -->
+                    <!-- Technical Skills (Original Percentages) -->
                     <div class="glass-card panel-card reveal visible">
                         <h2 class="panel-title"><i class="bx bx-code-curly"></i> Technical Skills</h2>
                         <div class="skill-list">
@@ -120,7 +125,7 @@
                         </div>
                     </div>
 
-                    <!-- Professional Skills (Existing Percentages) -->
+                    <!-- Professional Skills (Original Percentages) -->
                     <div class="glass-card panel-card reveal visible reveal-delay-1">
                         <h2 class="panel-title"><i class="bx bx-brain"></i> Professional Skills</h2>
                         <div class="circle-grid">
@@ -171,32 +176,52 @@
                     </div>
                 </div>
 
-                <!-- Mobile & Cloud Stack (No invented percentages) -->
-                <div class="reveal">
-                    <h2 class="panel-title" style="justify-content: center; margin-bottom: 24px;">
-                        <i class="bx bx-layer"></i> Mobile &amp; Cloud Technologies
-                    </h2>
-                    <div class="tech-badges-grid">
-                        <div class="glass-card tech-badge-card">
+                <!-- Mobile, Cloud & Dev Tools (Floating Cards, No Invented Percentages) -->
+                <div class="skills-section-block reveal">
+                    <div class="about-block-header">
+                        <h2>Mobile, Cloud &amp; <span class="gradient-text">Tools</span></h2>
+                        <p>Teknologi dan perangkat yang saya gunakan serta pelajari dalam membangun project.</p>
+                    </div>
+                    <div class="skills-tools-grid">
+                        <div class="tech-float-item reveal" data-tooltip="Flutter">
                             <i class="bx bxl-flutter"></i>
-                            <div>
-                                <h4>Flutter</h4>
-                                <span>Cross-platform UI framework</span>
-                            </div>
+                            <span>Flutter</span>
                         </div>
-                        <div class="glass-card tech-badge-card">
+                        <div class="tech-float-item reveal reveal-delay-1" data-tooltip="Dart">
                             <i class="bx bx-code-alt"></i>
-                            <div>
-                                <h4>Dart</h4>
-                                <span>Bahasa pemrograman Flutter</span>
-                            </div>
+                            <span>Dart</span>
                         </div>
-                        <div class="glass-card tech-badge-card">
+                        <div class="tech-float-item reveal reveal-delay-2" data-tooltip="Firebase">
                             <i class="bx bxl-firebase"></i>
-                            <div>
-                                <h4>Firebase</h4>
-                                <span>Backend, auth &amp; database cloud</span>
-                            </div>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="tech-float-item reveal" data-tooltip="Git">
+                            <i class="bx bxl-git"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="tech-float-item reveal reveal-delay-1" data-tooltip="GitHub">
+                            <i class="bx bxl-github"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="tech-float-item reveal reveal-delay-2" data-tooltip="Visual Studio Code">
+                            <i class="bx bxl-visual-studio"></i>
+                            <span>VS Code</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA -->
+                <div class="skills-section-block reveal">
+                    <div class="glass-card connect-cta-card">
+                        <h2>Lihat Penerapan <span class="gradient-text">Skill Saya</span></h2>
+                        <p>Jelajahi project yang saya buat dan sertifikat yang telah saya peroleh.</p>
+                        <div class="connect-cta-actions">
+                            <a href="projects.html" class="btn btn-primary">
+                                <i class="bx bx-briefcase-alt-2"></i> View Projects
+                            </a>
+                            <a href="certificates.html" class="btn btn-outline">
+                                <i class="bx bx-award"></i> View Certificates
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -207,9 +232,17 @@
     <footer class="footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Muhammad Rosyid. All rights reserved.</p>
-            <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas">
-                <i class="bx bx-up-arrow-alt"></i>
-            </a>
+            <div class="footer-links">
+                <a href="https://github.com/rosyiddoang448-gif" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                    <i class="bx bxl-github"></i>
+                </a>
+                <a href="mailto:rosyiddoang448@gmail.com" aria-label="Email" title="Email">
+                    <i class="bx bxs-envelope"></i>
+                </a>
+                <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas">
+                    <i class="bx bx-up-arrow-alt"></i>
+                </a>
+            </div>
         </div>
     </footer>
 

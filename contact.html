@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact — Muhammad Rosyid</title>
-    <meta name="description" content="Hubungi Muhammad Rosyid melalui email, WhatsApp, atau formulir kontak.">
+    <meta name="description" content="Hubungi Muhammad Rosyid melalui email, WhatsApp, GitHub, atau formulir kontak.">
     <link rel="stylesheet" href="style.css">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 </head>
@@ -45,18 +45,23 @@
     </header>
 
     <main>
-        <section class="page-section">
+        <section class="page-section" style="padding-bottom: 64px;">
             <div class="container">
                 <div class="section-header reveal visible">
-                    <span class="section-eyebrow"><i class="bx bx-envelope"></i> Contact</span>
+                    <div class="internship-badge" role="status" style="margin-bottom: 14px;">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Available for Internship &amp; Collaboration
+                    </div>
                     <h1 class="section-title">Hubungi <span class="gradient-text">Saya</span></h1>
-                    <p class="section-subtitle">Terbuka untuk diskusi proyek, kolaborasi, maupun peluang belajar bersama.</p>
+                    <p class="section-subtitle">Terbuka untuk diskusi proyek, kolaborasi, maupun peluang belajar dan magang.</p>
                 </div>
 
                 <div class="contact-grid">
+                    <!-- Info Column -->
                     <div class="glass-card contact-info-card reveal visible">
-                        <h2>Muhammad Rosyid</h2>
-                        <p>Software Developer • Web &amp; UI/UX Designer. Silakan hubungi saya melalui kontak di bawah atau kirim pesan lewat form.</p>
+                        <h2 style="margin-bottom: 6px;">Muhammad Rosyid</h2>
+                        <p class="about-role" style="margin-bottom: 14px;">Software Developer • Web &amp; UI/UX Designer</p>
+                        <p>Silakan hubungi saya melalui kontak langsung di bawah ini atau kirim pesan melalui formulir di samping.</p>
 
                         <div class="contact-list">
                             <div class="contact-list-item">
@@ -68,31 +73,45 @@
                             </div>
 
                             <div class="contact-list-item">
-                                <div class="contact-list-icon"><i class="bx bxs-phone"></i></div>
+                                <div class="contact-list-icon"><i class="bx bxl-whatsapp"></i></div>
                                 <div>
                                     <span>Telepon / WhatsApp</span>
                                     <a href="https://wa.me/6282142806258" target="_blank" rel="noopener noreferrer">0821-4280-6258</a>
                                 </div>
                             </div>
+
+                            <div class="contact-list-item">
+                                <div class="contact-list-icon"><i class="bx bxl-github"></i></div>
+                                <div>
+                                    <span>GitHub</span>
+                                    <a href="https://github.com/rosyiddoang448-gif" target="_blank" rel="noopener noreferrer">github.com/rosyiddoang448-gif</a>
+                                </div>
+                            </div>
                         </div>
 
-                        <div class="social-links">
+                        <div class="social-links" style="margin-top: 8px;">
                             <a href="https://wa.me/6282142806258" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
                                 <i class="bx bxl-whatsapp"></i>
                             </a>
                             <a href="mailto:rosyiddoang448@gmail.com" aria-label="Email" title="Email">
                                 <i class="bx bxs-envelope"></i>
                             </a>
+                            <a href="https://github.com/rosyiddoang448-gif" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                                <i class="bx bxl-github"></i>
+                            </a>
                             <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
                                 <i class="bx bxl-instagram-alt"></i>
-                            </a>
-                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
-                                <i class="bx bxl-linkedin"></i>
                             </a>
                         </div>
                     </div>
 
+                    <!-- Form Column -->
                     <div class="glass-card contact-form-card reveal visible reveal-delay-1">
+                        <h2 style="font-size: 1.4rem; margin-bottom: 6px;">Kirim <span class="gradient-text">Pesan</span></h2>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 22px;">
+                            Isi formulir di bawah, lalu aplikasi email Anda akan dibuka untuk mengirim pesan secara langsung.
+                        </p>
+
                         <form id="contactForm" novalidate>
                             <div class="form-row">
                                 <div class="form-group">
@@ -130,9 +149,20 @@
     <footer class="footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Muhammad Rosyid. All rights reserved.</p>
-            <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas">
-                <i class="bx bx-up-arrow-alt"></i>
-            </a>
+            <div class="footer-links">
+                <a href="https://github.com/rosyiddoang448-gif" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                    <i class="bx bxl-github"></i>
+                </a>
+                <a href="mailto:rosyiddoang448@gmail.com" aria-label="Email" title="Email">
+                    <i class="bx bxs-envelope"></i>
+                </a>
+                <a href="https://wa.me/6282142806258" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                    <i class="bx bxl-whatsapp"></i>
+                </a>
+                <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas">
+                    <i class="bx bx-up-arrow-alt"></i>
+                </a>
+            </div>
         </div>
     </footer>
 

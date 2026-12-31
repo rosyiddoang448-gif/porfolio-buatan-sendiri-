@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Certificates — Muhammad Rosyid</title>
-    <meta name="description" content="Koleksi sertifikat pelatihan dan kompetensi Muhammad Rosyid.">
+    <meta name="description" content="Koleksi 13 sertifikat pelatihan dan kompetensi Muhammad Rosyid dari Dicoding, CODEPOLITAN, dan lainnya.">
     <link rel="stylesheet" href="style.css">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 </head>
@@ -45,26 +45,33 @@
     </header>
 
     <main>
-        <section class="page-section">
+        <section class="page-section" style="padding-bottom: 64px;">
             <div class="container">
                 <div class="section-header reveal visible">
                     <span class="section-eyebrow"><i class="bx bx-award"></i> Certificates</span>
                     <h1 class="section-title">Galeri <span class="gradient-text">Sertifikat</span></h1>
-                    <p class="section-subtitle">Klik pada salah satu sertifikat untuk memperbesar dan melihat detailnya.</p>
+                    <p class="section-subtitle">Kumpulan sertifikat pelatihan dan kompetensi saya. Klik sertifikat untuk memperbesar.</p>
+                    <div class="skills-summary-pills">
+                        <span class="skills-summary-pill"><i class="bx bx-award"></i> 13 Sertifikat</span>
+                        <span class="skills-summary-pill"><i class="bx bx-badge-check"></i> 6 Dicoding</span>
+                        <span class="skills-summary-pill"><i class="bx bx-code-block"></i> 4 CODEPOLITAN</span>
+                    </div>
+                </div>
+
+                <!-- Filter Penerbit -->
+                <div class="filter-bar reveal visible" role="group" aria-label="Filter penerbit sertifikat">
+                    <button class="filter-btn cert-filter-btn active" data-cert-filter="all">Semua (13)</button>
+                    <button class="filter-btn cert-filter-btn" data-cert-filter="dicoding">Dicoding (6)</button>
+                    <button class="filter-btn cert-filter-btn" data-cert-filter="codepolitan">CODEPOLITAN (4)</button>
+                    <button class="filter-btn cert-filter-btn" data-cert-filter="dasar">Dasar &amp; Lainnya (3)</button>
                 </div>
 
                 <div class="certificates-grid">
-                    <article
-                        class="glass-card cert-card reveal visible"
-                        data-title="Belajar Dasar AI"
-                        data-issuer="Sertifikat kompetensi dasar Kecerdasan Buatan (AI)."
-                    >
+                    <article class="glass-card cert-card reveal visible" data-group="dasar" data-title="Belajar Dasar AI" data-issuer="Sertifikat kompetensi dasar Kecerdasan Buatan (AI).">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat1.png" alt="Sertifikat Belajar Dasar AI">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">Dasar AI</span>
+                            <img loading="lazy" src="Assage/sartivikat1.png" alt="Sertifikat Belajar Dasar AI">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Belajar Dasar AI</h3>
@@ -72,17 +79,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal visible reveal-delay-1"
-                        data-title="Belajar Dasar Pemrograman WEB"
-                        data-issuer="Sertifikat kompetensi dasar HTML, CSS, dan pembuatan halaman web."
-                    >
+                    <article class="glass-card cert-card reveal visible reveal-delay-1" data-group="dasar" data-title="Belajar Dasar Pemrograman WEB" data-issuer="Sertifikat kompetensi dasar HTML, CSS, dan pembuatan halaman web.">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat2.png" alt="Sertifikat Belajar Dasar Pemrograman WEB">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">Web</span>
+                            <img loading="lazy" src="Assage/sartivikat2.png" alt="Sertifikat Belajar Dasar Pemrograman WEB">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Belajar Dasar Pemrograman WEB</h3>
@@ -90,17 +91,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal visible reveal-delay-2"
-                        data-title="Pengenalan ke Logika (Pemrograman)"
-                        data-issuer="Sertifikat pengenalan logika algoritma dan pemecahan masalah pemrograman."
-                    >
+                    <article class="glass-card cert-card reveal visible reveal-delay-2" data-group="dasar" data-title="Pengenalan ke Logika (Pemrograman)" data-issuer="Sertifikat pengenalan logika algoritma dan pemecahan masalah pemrograman.">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat3.png" alt="Sertifikat Pengenalan ke Logika Pemrograman">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">Logika</span>
+                            <img loading="lazy" src="Assage/sartivikat3.png" alt="Sertifikat Pengenalan ke Logika Pemrograman">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Pengenalan ke Logika (Pemrograman)</h3>
@@ -108,17 +103,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal"
-                        data-title="Pengenalan Database Menggunakan MySQL"
-                        data-issuer="CODEPOLITAN • 20 Mei 2026 (Validitas: codepolitan.com/c/OT9YQLY)"
-                    >
+                    <article class="glass-card cert-card reveal" data-group="codepolitan" data-title="Pengenalan Database Menggunakan MySQL" data-issuer="CODEPOLITAN • 20 Mei 2026 (Validitas: codepolitan.com/c/OT9YQLY)">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat4.jpg" alt="Sertifikat Pengenalan Database Menggunakan MySQL">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">CODEPOLITAN</span>
+                            <img loading="lazy" src="Assage/sartivikat4.jpg" alt="Sertifikat Pengenalan Database Menggunakan MySQL">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Pengenalan Database Menggunakan MySQL</h3>
@@ -126,17 +115,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal reveal-delay-1"
-                        data-title="Belajar GIT untuk Pemula"
-                        data-issuer="CODEPOLITAN • 19 Mei 2026 (Validitas: codepolitan.com/c/ZYT64US)"
-                    >
+                    <article class="glass-card cert-card reveal reveal-delay-1" data-group="codepolitan" data-title="Belajar GIT untuk Pemula" data-issuer="CODEPOLITAN • 19 Mei 2026 (Validitas: codepolitan.com/c/ZYT64US)">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat5.jpg" alt="Sertifikat Belajar GIT untuk Pemula">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">CODEPOLITAN</span>
+                            <img loading="lazy" src="Assage/sartivikat5.jpg" alt="Sertifikat Belajar GIT untuk Pemula">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Belajar GIT untuk Pemula</h3>
@@ -144,17 +127,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal reveal-delay-2"
-                        data-title="Menggunakan Bootstrap Framework"
-                        data-issuer="CODEPOLITAN • 20 Mei 2026 (Validitas: codepolitan.com/c/T0R6N8V)"
-                    >
+                    <article class="glass-card cert-card reveal reveal-delay-2" data-group="codepolitan" data-title="Menggunakan Bootstrap Framework" data-issuer="CODEPOLITAN • 20 Mei 2026 (Validitas: codepolitan.com/c/T0R6N8V)">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat6.jpg" alt="Sertifikat Menggunakan Bootstrap Framework">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">CODEPOLITAN</span>
+                            <img loading="lazy" src="Assage/sartivikat6.jpg" alt="Sertifikat Menggunakan Bootstrap Framework">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Menggunakan Bootstrap Framework</h3>
@@ -162,17 +139,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal"
-                        data-title="Belajar Git Pemula"
-                        data-issuer="CODEPOLITAN • 20 Mei 2026 (Validitas: codepolitan.com/c/D1KWOTU)"
-                    >
+                    <article class="glass-card cert-card reveal" data-group="codepolitan" data-title="Belajar Git Pemula" data-issuer="CODEPOLITAN • 20 Mei 2026 (Validitas: codepolitan.com/c/D1KWOTU)">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat7.jpg" alt="Sertifikat Belajar Git Pemula">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">CODEPOLITAN</span>
+                            <img loading="lazy" src="Assage/sartivikat7.jpg" alt="Sertifikat Belajar Git Pemula">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Belajar Git Pemula</h3>
@@ -180,17 +151,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal reveal-delay-1"
-                        data-title="Memulai Pemrograman Dengan C"
-                        data-issuer="Dicoding • 30 September 2026 (Verifikasi: dicoding.com/certificates/1OP87NV31ZQK)"
-                    >
+                    <article class="glass-card cert-card reveal reveal-delay-1" data-group="dicoding" data-title="Memulai Pemrograman Dengan C" data-issuer="Dicoding • 30 September 2026 (Verifikasi: dicoding.com/certificates/1OP87NV31ZQK)">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat8.jpg" alt="Sertifikat Memulai Pemrograman Dengan C">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">Dicoding</span>
+                            <img loading="lazy" src="Assage/sartivikat8.jpg" alt="Sertifikat Memulai Pemrograman Dengan C">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Memulai Pemrograman Dengan C</h3>
@@ -198,17 +163,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal reveal-delay-2"
-                        data-title="Memulai Pemrograman dengan Haskell"
-                        data-issuer="Dicoding • 30 September 2026 (Verifikasi: dicoding.com/certificates/KEXLM8N7RZG2)"
-                    >
+                    <article class="glass-card cert-card reveal reveal-delay-2" data-group="dicoding" data-title="Memulai Pemrograman dengan Haskell" data-issuer="Dicoding • 30 September 2026 (Verifikasi: dicoding.com/certificates/KEXLM8N7RZG2)">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat9.jpg" alt="Sertifikat Memulai Pemrograman dengan Haskell">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">Dicoding</span>
+                            <img loading="lazy" src="Assage/sartivikat9.jpg" alt="Sertifikat Memulai Pemrograman dengan Haskell">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Memulai Pemrograman dengan Haskell</h3>
@@ -216,17 +175,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal"
-                        data-title="Belajar Dasar Manajemen Proyek"
-                        data-issuer="Dicoding • 29 September 2026 (Verifikasi: dicoding.com/certificates/EYX4O0KVJXDL)"
-                    >
+                    <article class="glass-card cert-card reveal" data-group="dicoding" data-title="Belajar Dasar Manajemen Proyek" data-issuer="Dicoding • 29 September 2026 (Verifikasi: dicoding.com/certificates/EYX4O0KVJXDL)">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat10.jpg" alt="Sertifikat Belajar Dasar Manajemen Proyek">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">Dicoding</span>
+                            <img loading="lazy" src="Assage/sartivikat10.jpg" alt="Sertifikat Belajar Dasar Manajemen Proyek">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Belajar Dasar Manajemen Proyek</h3>
@@ -234,17 +187,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal reveal-delay-1"
-                        data-title="Belajar Penerapan Data Science dengan Microsoft Fabric"
-                        data-issuer="Dicoding • 30 September 2026 (Verifikasi: dicoding.com/certificates/GRX50QY02Z0M)"
-                    >
+                    <article class="glass-card cert-card reveal reveal-delay-1" data-group="dicoding" data-title="Belajar Penerapan Data Science dengan Microsoft Fabric" data-issuer="Dicoding • 30 September 2026 (Verifikasi: dicoding.com/certificates/GRX50QY02Z0M)">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat11.png" alt="Sertifikat Belajar Penerapan Data Science dengan Microsoft Fabric">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">Dicoding</span>
+                            <img loading="lazy" src="Assage/sartivikat11.png" alt="Sertifikat Belajar Penerapan Data Science dengan Microsoft Fabric">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Belajar Penerapan Data Science dengan Microsoft Fabric</h3>
@@ -252,17 +199,11 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal reveal-delay-2"
-                        data-title="Pengenalan ke Logika Pemrograman (Programming Logic 101)"
-                        data-issuer="Dicoding • 14 Oktober 2025 (Verifikasi: dicoding.com/certificates/1RXYQ2WYKZVM)"
-                    >
+                    <article class="glass-card cert-card reveal reveal-delay-2" data-group="dicoding" data-title="Pengenalan ke Logika Pemrograman (Programming Logic 101)" data-issuer="Dicoding • 14 Oktober 2025 (Verifikasi: dicoding.com/certificates/1RXYQ2WYKZVM)">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat12.jpg" alt="Sertifikat Pengenalan ke Logika Pemrograman (Programming Logic 101)">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">Dicoding</span>
+                            <img loading="lazy" src="Assage/sartivikat12.jpg" alt="Sertifikat Pengenalan ke Logika Pemrograman (Programming Logic 101)">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Pengenalan ke Logika Pemrograman (Programming Logic 101)</h3>
@@ -270,23 +211,33 @@
                         </div>
                     </article>
 
-                    <article
-                        class="glass-card cert-card reveal"
-                        data-title="Memulai Pemrograman Dengan Java"
-                        data-issuer="Dicoding • 29 September 2026 (Verifikasi: dicoding.com/certificates/53XEMYKG9PRN)"
-                    >
+                    <article class="glass-card cert-card reveal" data-group="dicoding" data-title="Memulai Pemrograman Dengan Java" data-issuer="Dicoding • 29 September 2026 (Verifikasi: dicoding.com/certificates/53XEMYKG9PRN)">
                         <div class="cert-thumb">
-                            <img src="Assage/sartivikat13.png" alt="Sertifikat Memulai Pemrograman Dengan Java">
-                            <div class="cert-zoom-overlay">
-                                <i class="bx bx-zoom-in"></i>
-                                <span>Perbesar</span>
-                            </div>
+                            <span class="cert-issuer-badge">Dicoding</span>
+                            <img loading="lazy" src="Assage/sartivikat13.png" alt="Sertifikat Memulai Pemrograman Dengan Java">
+                            <div class="cert-zoom-overlay"><i class="bx bx-zoom-in"></i><span>Perbesar</span></div>
                         </div>
                         <div class="cert-body">
                             <h3>Memulai Pemrograman Dengan Java</h3>
                             <p>Dicoding • 29 September 2026</p>
                         </div>
                     </article>
+                </div>
+
+                <!-- CTA -->
+                <div class="skills-section-block reveal">
+                    <div class="glass-card connect-cta-card">
+                        <h2>Ingin Melihat <span class="gradient-text">Karya Saya?</span></h2>
+                        <p>Jelajahi project yang saya bangun atau hubungi saya untuk berkolaborasi.</p>
+                        <div class="connect-cta-actions">
+                            <a href="projects.html" class="btn btn-primary">
+                                <i class="bx bx-briefcase-alt-2"></i> View Projects
+                            </a>
+                            <a href="contact.html" class="btn btn-outline">
+                                <i class="bx bx-send"></i> Contact Me
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -305,9 +256,20 @@
     <footer class="footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Muhammad Rosyid. All rights reserved.</p>
-            <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas">
-                <i class="bx bx-up-arrow-alt"></i>
-            </a>
+            <div class="footer-links">
+                <a href="https://github.com/rosyiddoang448-gif" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                    <i class="bx bxl-github"></i>
+                </a>
+                <a href="mailto:rosyiddoang448@gmail.com" aria-label="Email" title="Email">
+                    <i class="bx bxs-envelope"></i>
+                </a>
+                <a href="https://wa.me/6282142806258" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                    <i class="bx bxl-whatsapp"></i>
+                </a>
+                <a href="#top" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas">
+                    <i class="bx bx-up-arrow-alt"></i>
+                </a>
+            </div>
         </div>
     </footer>
 

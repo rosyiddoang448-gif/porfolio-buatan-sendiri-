@@ -323,22 +323,29 @@
     }
 
     /* ----------------------------------------------------------------------
-       11. PROJECTS FILTER & DETAIL MODAL
+       11. PROJECTS FILTER, EMPTY STATE & DETAIL MODAL
        ---------------------------------------------------------------------- */
     const filterButtons = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('.project-card[data-category]');
+    const emptyState = document.getElementById('projectsEmptyState');
 
     filterButtons.forEach(btn => {
         btn.addEventListener('click', () => {
             filterButtons.forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
             const filter = btn.getAttribute('data-filter');
+            let visibleCount = 0;
 
             projectCards.forEach(card => {
-                const cat = card.getAttribute('data-category');
-                const show = filter === 'all' || cat === filter;
+                const cats = (card.getAttribute('data-category') || '').split(',').map(c => c.trim());
+                const show = filter === 'all' || cats.includes(filter);
                 card.classList.toggle('hidden-item', !show);
+                if (show) visibleCount++;
             });
+
+            if (emptyState) {
+                emptyState.classList.toggle('show', visibleCount === 0);
+            }
         });
     });
 
@@ -348,11 +355,12 @@
         const modalTitle = projectModal.querySelector('.modal-title');
         const modalDesc = projectModal.querySelector('.modal-desc');
         const modalTags = projectModal.querySelector('.tech-tags');
+        const modalFeatures = projectModal.querySelector('.project-modal-features');
         const modalClose = projectModal.querySelector('.modal-close');
 
         document.querySelectorAll('[data-open-project]').forEach(trigger => {
             trigger.addEventListener('click', () => {
-                const card = trigger.closest('.project-card');
+                const card = trigger.closest('.project-card') || trigger.closest('.featured-showcase');
                 if (!card) return;
                 modalImg.src = card.getAttribute('data-img') || '';
                 modalImg.alt = card.getAttribute('data-title') || 'Project Preview';
@@ -361,6 +369,10 @@
                 if (modalTags) {
                     const tags = (card.getAttribute('data-tech') || '').split(',').map(t => t.trim()).filter(Boolean);
                     modalTags.innerHTML = tags.map(t => `<span>${t}</span>`).join('');
+                }
+                if (modalFeatures) {
+                    const feats = (card.getAttribute('data-features') || '').split('|').map(f => f.trim()).filter(Boolean);
+                    modalFeatures.innerHTML = feats.map(f => `<li><i class="bx bx-check-circle"></i><span>${f}</span></li>`).join('');
                 }
                 projectModal.classList.add('open');
                 document.body.style.overflow = 'hidden';
@@ -382,8 +394,22 @@
     }
 
     /* ----------------------------------------------------------------------
-       12. CERTIFICATE LIGHTBOX MODAL
+       12. CERTIFICATE FILTER & LIGHTBOX MODAL
        ---------------------------------------------------------------------- */
+    const certFilterBtns = document.querySelectorAll('.cert-filter-btn');
+    const certCardsAll = document.querySelectorAll('.cert-card[data-group]');
+    certFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            certFilterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            const filter = btn.getAttribute('data-cert-filter');
+            certCardsAll.forEach(card => {
+                const group = card.getAttribute('data-group');
+                card.classList.toggle('hidden-item', filter !== 'all' && group !== filter);
+            });
+        });
+    });
+
     const certModal = document.getElementById('certModal');
     if (certModal) {
         const modalImg = certModal.querySelector('.modal-img');
@@ -659,4 +685,59 @@
             if (!isOpen) item.classList.add('open');
         });
     });
+
+    /* ----------------------------------------------------------------------
+       20. INTERACTIVE MOUSE-FOLLOW GLOW (DESKTOP ONLY)
+       ---------------------------------------------------------------------- */
+    if (isDesktopPointer && !prefersReducedMotion) {
+        const mouseGlow = document.createElement('div');
+        mouseGlow.className = 'mouse-glow';
+        mouseGlow.setAttribute('aria-hidden', 'true');
+        document.body.appendChild(mouseGlow);
+
+        window.addEventListener('mousemove', (e) => {
+            mouseGlow.style.opacity = '1';
+            mouseGlow.style.left = `${e.clientX}px`;
+            mouseGlow.style.top = `${e.clientY}px`;
+        }, { passive: true });
+
+        document.addEventListener('mouseleave', () => {
+            mouseGlow.style.opacity = '0';
+        });
+    }
+
+    /* ----------------------------------------------------------------------
+       21. MAGNETIC BUTTON EFFECT (DESKTOP ONLY)
+       ---------------------------------------------------------------------- */
+    if (isDesktopPointer && !prefersReducedMotion) {
+        document.querySelectorAll('.btn-primary, .btn-outline').forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = (e.clientX - rect.left - rect.width / 2) * 0.14;
+                const y = (e.clientY - rect.top - rect.height / 2) * 0.18;
+                btn.style.transform = `translate(${x}px, ${y}px)`;
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = '';
+            });
+        });
+    }
+
+    /* ----------------------------------------------------------------------
+       22. SUBTLE 3D TILT ON HERO PHOTO & PROJECT CARDS (DESKTOP ONLY)
+       ---------------------------------------------------------------------- */
+    if (isDesktopPointer && !prefersReducedMotion) {
+        document.querySelectorAll('.fullbody-frame, .project-card').forEach(card => {
+            card.classList.add('tilt-card');
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = (e.clientX - rect.left) / rect.width - 0.5;
+                const y = (e.clientY - rect.top) / rect.height - 0.5;
+                card.style.transform = `perspective(1000px) rotateX(${y * -5}deg) rotateY(${x * 5}deg) translateY(-4px)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = '';
+            });
+        });
+    }
 })();
